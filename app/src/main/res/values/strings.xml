@@ -1,0 +1,152 @@
+<resources>
+    <string name="app_name">Illo Flex App</string>
+    <string name="q1">¿Qué tipo de actividad te resulta más atractiva?</string>
+    <string name="q1_r1">Crear algo nuevo (dibujar, diseñar, imaginar ideas)</string>
+    <string name="q1_r2">Ayudar a otras personas en su día a día</string>
+    <string name="q1_r3">Organizar o coordinar actividades</string>
+    <string name="q1_r4">Trabajar con datos o información ordenada</string>
+
+    <string name="q2">Cuando trabajas con otras personas, ¿qué sueles hacer mejor?</string>
+    <string name="q2_r1">Analizar la situación y proponer soluciones</string>
+    <string name="q2_r2">Escuchar, apoyar y facilitar el trabajo del grupo</string>
+    <string name="q2_r3">Tomar decisiones para que las cosas avancen</string>
+    <string name="q2_r4">Organizar tareas, tiempos o recursos</string>
+
+    <string name="q3">Al final del día, ¿qué te hace sentir que ha merecido la pena?</string>
+    <string name="q3_r1">Haber entendido algo complejo</string>
+    <string name="q3_r2">Haber creado algo propio</string>
+    <string name="q3_r3">Haber ayudado a alguien</string>
+    <string name="q3_r4">Haber dejado todo claro y ordenado</string>
+
+    <string name="q4">¿En qué tipo de entorno te sentirías más cómodo/a trabajando?</string>
+    <string name="q4_r1">En un entorno práctico (taller, campo, laboratorio, espacio técnico)</string>
+    <string name="q4_r2">En un entorno creativo y flexible</string>
+    <string name="q4_r3">En un lugar con trato constante con personas</string>
+    <string name="q4_r4">En una oficina organizada y estructurada</string>
+
+    <string name="q5">¿De qué manera sientes que aportas más valor a un equipo?</string>
+    <string name="q5_r1">Resolviendo problemas prácticos</string>
+    <string name="q5_r2">Aportando ideas originales</string>
+    <string name="q5_r3">Ayudando y comprendiendo a otras personas</string>
+    <string name="q5_r4">Manteniendo el orden y la planificación</string>
+
+    <string name="q6">¿Qué tipo de tareas te resultan más agradables?</string>
+    <string name="q6_r1">Reparar, montar o trabajar con materiales</string>
+    <string name="q6_r2">Analizar información o buscar explicaciones</string>
+    <string name="q6_r3">Atender personas o resolver dudas</string>
+    <string name="q6_r4">Gestionar documentación o procesos</string>
+
+    <string name="q7">Cuando tienes que hacer un trabajo importante, ¿qué te resulta más cómodo?</string>
+    <string name="q7_r1">Pensarlo y resolverlo por mi cuenta</string>
+    <string name="q7_r2">Compartirlo con otras personas y avanzar juntos</string>
+    <string name="q7_r3">Probar diferentes ideas hasta encontrar una propia</string>
+    <string name="q7_r4">Seguir un método claro paso a paso</string>
+
+    <string name="q8">¿En qué tipo de entorno te sentirías más a gusto?</string>
+    <string name="q8_r1">Donde se trabaja con herramientas o materiales</string>
+    <string name="q8_r2">Donde se crean ideas o contenidos</string>
+    <string name="q8_r3">Donde hay trato frecuente con personas</string>
+    <string name="q8_r4">Donde todo está organizado y estructurado</string>
+
+    <string name="q9">Cuando formas parte de un grupo, ¿qué rol te atrae más?</string>
+    <string name="q9_r1">Encargarte de las tareas prácticas</string>
+    <string name="q9_r2">Proponer ideas nuevas</string>
+    <string name="q9_r3">Cuidar el ambiente y la comunicación</string>
+    <string name="q9_r4">Tomar decisiones y coordinar</string>
+
+    <string name="q10">¿Qué tipo de trabajo te resulta más interesante?</string>
+    <string name="q10_r1">Reparar o construir cosas</string>
+    <string name="q10_r2">Analizar datos o información</string>
+    <string name="q10_r3">Tomar decisiones basadas en resultados</string>
+    <string name="q10_r4">Organizar tareas o recursos</string>
+
+    <string name="q11">¿Qué te hace sentir más satisfecho/a cuando terminas una tarea?</string>
+    <string name="q11_r1">Haberlo resuelto por mí mismo/a</string>
+    <string name="q11_r2">Saber que ayudé a alguien</string>
+    <string name="q11_r3">Haber creado algo propio</string>
+    <string name="q11_r4">Haber cumplido con lo esperado</string>
+
+    <string name="q12">Cuando surge un problema, tú sueles…</string>
+    <string name="q12_r1">Buscar una solución práctica</string>
+    <string name="q12_r2">Analizar distintas opciones</string>
+    <string name="q12_r3">Pedir apoyo o colaborar</string>
+    <string name="q12_r4">Seguir un método paso a paso</string>
+
+    <string name="q13">Si algo no sale como esperabas, tú tiendes a…</string>
+    <string name="q13_r1">Probar soluciones hasta que funcione</string>
+    <string name="q13_r2">Pensar con calma qué ha fallado</string>
+    <string name="q13_r3">Buscar una alternativa creativa</string>
+    <string name="q13_r4">Reorganizar el proceso</string>
+
+    <string name="q14">¿Qué situación te haría sentir más satisfecho/a?</string>
+    <string name="q14_r1">Ver un resultado concreto de tu trabajo</string>
+    <string name="q14_r2">Entender algo que antes no comprendías</string>
+    <string name="q14_r3">Crear algo propio</string>
+    <string name="q14_r4">Ayudar a mejorar la vida de alguien</string>
+
+    <string name="q15">¿Con cuál de estas frases te identificas más?</string>
+    <string name="q15_r1">Prefiero analizar las cosas por mi cuenta antes de pedir ayuda.</string>
+    <string name="q15_r2">Me siento mejor cuando comparto y colaboro con otros.</string>
+    <string name="q15_r3">Me gusta expresarme de forma creativa</string>
+    <string name="q15_r4">Me siento cómodo/a siguiendo una estructura clara</string>
+
+    <!-- Resultados del test -->
+    <string name="result_title">Tu perfil principal es:</string>
+
+    <string name="perfil_r">Realista</string>
+    <string name="perfil_i">Investigador</string>
+    <string name="perfil_a">Artístico</string>
+    <string name="perfil_s">Social</string>
+    <string name="perfil_e">Emprendedor</string>
+    <string name="perfil_c">Convencional</string>
+
+    <string name="desc_r">
+    Te gusta trabajar con cosas concretas, prácticas y visibles.
+    Sueles sentirte cómodo/a en entornos técnicos donde puedes usar herramientas, maquinaria o tecnología.
+
+    Prefieres tareas claras, con resultados tangibles, y aprender haciendo.
+    Destacas en actividades de mantenimiento, montaje, producción, instalaciones y procesos técnicos.
+
+    Te motivan los trabajos donde ves el resultado directo de tu esfuerzo.</string>
+
+    <string name="desc_i">Te interesa comprender cómo funcionan las cosas y resolver problemas complejos.
+    Disfrutas analizando, investigando y trabajando con datos, lógica o sistemas.
+
+    Te sientes cómodo/a en tareas que requieren concentración, precisión y pensamiento crítico.
+    Sueles destacar en ámbitos como la informática, la ciencia aplicada, los laboratorios o la ciberseguridad.
+
+    Prefieres trabajar con ideas y conocimiento más que con tareas rutinarias.</string>
+
+    <string name="desc_a">Te motiva la creatividad, la expresión personal y la originalidad.
+    Disfrutas creando, diseñando y comunicando ideas de forma visual, sonora o interactiva.
+
+    Prefieres entornos flexibles donde puedas innovar y experimentar.
+    Sueles destacar en áreas como el diseño gráfico, audiovisual, animación, videojuegos o contenidos digitales.
+
+    Valoras más la expresión y la estética que las normas rígidas.</string>
+
+    <string name="desc_s">Te interesa trabajar con personas y ayudar a los demás.
+    Disfrutas cooperando, comunicando y apoyando a quienes te rodean.
+
+    Te sientes cómodo/a en entornos educativos, sociales o asistenciales.
+    Sueles destacar en ámbitos como la educación, la integración social, la mediación o el cuidado de personas.
+
+    Te motivan los trabajos con impacto humano y social.</string>
+
+    <string name="desc_e">Te motiva liderar, tomar decisiones y alcanzar objetivos.
+    Disfrutas organizando, persuadiendo y coordinando personas o proyectos.
+
+    Te sientes cómodo/a en entornos dinámicos, competitivos o comerciales.
+    Sueles destacar en áreas como el marketing, las ventas, la gestión empresarial o el emprendimiento.
+
+    Prefieres roles activos con responsabilidad y autonomía.</string>
+
+    <string name="desc_c">Te sientes cómodo/a trabajando con orden, estructura y normas claras.
+    Disfrutas organizando información, gestionando datos y siguiendo procedimientos.
+
+    Prefieres tareas bien definidas y entornos estables.
+    Sueles destacar en ámbitos administrativos, contables, de gestión documental o apoyo organizativo.
+
+    Te motiva la precisión, la fiabilidad y el control de los procesos.</string>
+
+</resources>
